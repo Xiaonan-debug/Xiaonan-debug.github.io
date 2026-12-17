@@ -35,8 +35,6 @@ My recent first-author work includes **[SecProbe](https://xiaonan-debug.github.i
 
 I study **large language models (LLMs)**, with a focus on:
 
-- **Recursive Self-Improvement**: systems that improve themselves, from self-evolving research agents to models trained on their own data.
-- **Cybersecurity**: evaluating and improving coding agents on real-world vulnerabilities.
-- **Agents**: long-horizon LLM agents that learn from experience.
-- **Post-Training**: reinforcement learning and adaptive reasoning for more capable, reliable models.
-- **Synthetic Data**: generating and curating data that targets a model's weaknesses without collapse.
+- **Trustworthy AI**
+- **LLM post-training**
+- **LLM or agent evaluation**
