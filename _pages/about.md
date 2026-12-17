@@ -35,6 +35,6 @@ My recent first-author work includes **[SecProbe](https://xiaonan-debug.github.i
 
 I study **large language models (LLMs)**, with a focus on:
 
-- **Trustworthy AI**: Exploring LLMs in cybersecurity and the reliability of learning from synthetic data, including model collapse.
-- **LLM post-training**: Exploring supervised fine-tuning (SFT) and reinforcement learning (RL) for reasoning, including adaptive reasoning in AdaReasoner.
-- **LLM or agent evaluation**: Benchmarking and adaptively evaluating LLMs and agents, including coding agents on real-world cybersecurity vulnerabilities.
+- **Trustworthy AI**: Studying the security, robustness, and reliability of AI systems, particularly LLMs.
+- **LLM post-training**: Adapting and improving pretrained LLMs to enhance their capabilities and reasoning.
+- **LLM or agent evaluation**: Assessing the capabilities and limitations of LLMs and agents through benchmarks and evaluation methods.
