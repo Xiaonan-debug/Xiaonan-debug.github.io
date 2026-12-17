@@ -29,12 +29,12 @@ latest_posts:
 
 I am a Ph.D. student in Computer Science and Engineering (CSE) at the [University of Notre Dame](https://www.nd.edu/), where I am fortunate to be advised by Prof. [Xiangliang Zhang](https://sites.nd.edu/xiangliang-zhang/). Previously, I was a Student Researcher at [Bake AI](https://bakeai.inc/), and I received my B.S. in Data Science and Computer Science from the [Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/).
 
-My recent first-author work includes **[SecProbe](https://xiaonan-debug.github.io/secprobe-page/)**, an adaptive evaluation framework for coding agents on real-world cybersecurity vulnerabilities; **KITE**, a method for learning from synthetic data without model collapse; and **RefineLab** (AAAI 2026), which automatically optimizes benchmark datasets toward explicit quality targets.
+My recent first-author work includes **[SecProbe](https://xiaonan-debug.github.io/secprobe-page/)** (ICLR 2027), an adaptive evaluation framework for coding agents on real-world cybersecurity vulnerabilities; **KITE**, a method for learning from synthetic data without model collapse; and **RefineLab** (AAAI 2026), which automatically optimizes benchmark datasets toward explicit quality targets.
 
 ## Research Interests
 
 I study **large language models (LLMs)**, with a focus on:
 
-- **Trustworthy AI**
-- **LLM post-training**
-- **LLM or agent evaluation**
+- **Trustworthy AI**: Exploring LLMs in cybersecurity and the reliability of learning from synthetic data, including model collapse.
+- **LLM post-training**: Exploring supervised fine-tuning (SFT) and reinforcement learning (RL) for reasoning, including adaptive reasoning in AdaReasoner.
+- **LLM or agent evaluation**: Benchmarking and adaptively evaluating LLMs and agents, including coding agents on real-world cybersecurity vulnerabilities.
